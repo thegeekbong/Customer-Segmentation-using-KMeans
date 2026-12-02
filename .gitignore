@@ -1,0 +1,9 @@
+data/
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+model/
+.venv-sm2/
+CONTEXT.md
+data/
+.env
