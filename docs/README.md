@@ -136,7 +136,7 @@ In addition to that, I do feel that log-transform of the Recency slightly overco
 
 ## Running it yourself
 
-1. `git clone kMeans_CS1 && cd kMeans_CS1`
+1. `git clone https://github.com/thegeekbong/kMeans_CS1.git && cd kMeans_CS1`
 2. `python -m venv .venv && source .venv/bin/activate`
 3. `pip install -r requirements-sm2.txt`
 4. `cp .env.example .env` and set `PORTFOLIO_BUCKET` to a bucket you own.
