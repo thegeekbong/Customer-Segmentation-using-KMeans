@@ -115,7 +115,7 @@ The core difference between the two implementations is -
 
 While `sklearn` is about 2% better here; this was a bit of a surprise as the SageMaker's implementation of KMeans is built for better performance, however, it is built for datasets that do not fit in the memory easily and thus, uses mini-batching and center over-provisioning to scale. 
 
-However, with our dataset that is of a few thousands rows along with 3 dimensions only; there is no scaling problems. 
+However, with our dataset that is of a few thousands rows along with 3 dimensions only; there is no scaling problem. 
 
 In addition to that, the `skLearn`'s implementation let us reproduce our results on the same dataset, however, SageMaker's implementation does not have any such possibility and thus, depending on the number of times that the notebook was run, every time, I was getting a different value. 
 Repeated training runs with identical hyperparameters produced different cluster assignments and different MSDs. The built-in algorithm exposes no seed parameters, so runs cannot be pinned; `sklearn` with `random_state=42` reproduces exactly. 
@@ -130,7 +130,7 @@ I would choose the `sklearn` implementation for this use case, as we do not have
 
 ## Limitations
 
-It should be noted that I dropped around ~135,000 rows, which is almost 25% of the transactions as they did not have any `CustomerID`. This segmentation only covers identified customers, however, those rows represents real revenue that cannot be attributed to any customer. 
+It should be noted that I dropped around ~135,000 rows, which is almost 25% of the transactions as they did not have any `CustomerID`. This segmentation only covers identified customers, however, those rows represent real revenue that cannot be attributed to any customer. 
 
 In addition to that, I do feel that log-transform of the Recency slightly overcorrected (1.25 -> -0.38). 
 
